@@ -30,8 +30,8 @@ Practical DJ performance tools for transitions and for shaping incoming audio: a
 - **Shake:** A filter accent: the resonance peak jumps up for a moment, a 'wow' on the beat.
 - **LFO:** No LFO: the filter only moves when you move it.
 - **Perform:** Push in over 8 or 16 bars into a breakdown, snap the handle back on the one. Shake on the last beat before the drop.
-- **Source material:** Full mixes from a DJ mixer's send, drum loops, vocals, synth lines.
-- **Use for:** Breakdowns, builds, blending two tracks, ducking a vocal under a beat.
+- **Source material:** Vocals, and drum-loop or synth samples. It shapes the mic's own sound, not the track on your decks.
+- **Use for:** Breakdowns, builds, filtering a loop or vocal in and out under the beat.
 - **Limitations:** LOWPASS has only cutoff, no resonance control: the EQ peak supplies the resonant bump, at a fixed frequency rather than tracking the cutoff.
 
 ### 2. HIGH CUT
@@ -55,8 +55,8 @@ Practical DJ performance tools for transitions and for shaping incoming audio: a
 - **Handle:** Raises the high-pass cutoff: push in to remove the lows and thin the sound out. Linear. Shake can add 0.25 on top, so the most it reaches is 0.95.
 - **Shake:** A filtering accent: the high-pass jumps up for a moment, a quick 'whoosh' of thinness.
 - **LFO:** No LFO.
-- **Perform:** Push in over the last bars of the outgoing track while the new kick comes in on the mixer, then let go.
-- **Source material:** Full mixes, drum loops, vocals, basslines you want out of the way.
+- **Perform:** Start a loop on grey and push in over the last bars of the outgoing track while the new kick comes in on the mixer, then let go.
+- **Source material:** Vocals, and drum-loop or bass samples you want out of the way.
 - **Use for:** Bass swaps, intros, making space, tension before a drop.
 - **Limitations:** A gentle slope, not a steep DJ-mixer isolator: the lows fade rather than vanish completely.
 
@@ -138,7 +138,7 @@ Darker transitions for underground club sets and atmospheric performance: cross-
 - **Shake:** An echo accent: feedback surges to 0.80 for a moment.
 - **LFO:** Slow sine (one cycle every five seconds) on the repeats' low-pass: the echoes breathe darker and brighter.
 - **Perform:** Fire the vocal sample or a short phrase and slowly push in; the echo turns from a tail into a rhythm of its own.
-- **Source material:** Vocals, spoken word, percussion, short synth phrases.
+- **Source material:** Vocals, spoken word, percussion near the mic, short synth-phrase samples.
 - **Use for:** Atmospheric bridges, dark transitions, filling space between tracks.
 - **Limitations:** The EP-2350 output is mono-summed on many setups, so the cross-feed is heard as density and movement more than as ping-pong.
 
@@ -190,7 +190,7 @@ Darker transitions for underground club sets and atmospheric performance: cross-
 - **Shake:** A distortion accent: drive jumps from 14 to 30 for a moment.
 - **LFO:** No LFO.
 - **Perform:** Rest lightly on it for MC lines; push for a shouted hook, shake on the accent.
-- **Source material:** MC vocals, drums, the industrial hit, basslines.
+- **Source material:** MC vocals, the industrial hit, and drum or bass samples.
 - **Use for:** Hype moments, aggressive drops, industrial and techno sets.
 - **Limitations:** No limiter on the output. Set the volume under the lid with the handle fully pushed. No BUS routing is used, so the clean part comes from DIST mix rather than a parallel path.
 
@@ -216,6 +216,6 @@ Darker transitions for underground club sets and atmospheric performance: cross-
 - **Shake:** A reverb accent: spring-mix jumps to 0.95, the classic tank 'boing'.
 - **LFO:** No LFO.
 - **Perform:** Push in on the last hit of a track, switch to clean on the next downbeat and let the tail finish. Shake to 'kick the tank'.
-- **Source material:** Snares, the spring hit, vocals, stabs, full mixes.
+- **Source material:** Vocals, the spring hit, and snare or stab samples.
 - **Use for:** Track exits, dub endings, transitions into silence.
 - **Limitations:** Uses the chain's one REVERB. Long tails: leave space before the next track.

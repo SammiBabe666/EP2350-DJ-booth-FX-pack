@@ -377,7 +377,7 @@ def docs_section(disk_ct, disk_lt):
 <h3>how to perform these packs</h3>
 <ul>
 <li>every preset rests close to clean: leave it on and only push when you need the move.</li>
-<li>club tools is the dj mixer on the mic: filter drop into a breakdown, high cut over a bass swap, echo throw on the last word, brake down to end a track.</li>
+<li>club tools puts dj‑mixer moves on the mic&#x27;s own sound: filter drop into a breakdown, high cut over a bass swap, echo throw on the last word, brake down to end a track.</li>
 <li>late transmission is for the darker hours: cross‑fed echoes for bridges, dub filter for long blends, dirty channel for the hype, spring exit to leave.</li>
 <li>shake is punctuation: one wrist flick on the beat before a drop.</li>
 </ul>

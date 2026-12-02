@@ -97,9 +97,9 @@ PRESETS = [
         "lfo_text": "No LFO: the filter only moves when you move it.",
         "live": "Push in over 8 or 16 bars into a breakdown, snap the handle back on the "
                 "one. Shake on the last beat before the drop.",
-        "sources": "Full mixes from a DJ mixer's send, drum loops, vocals, synth lines.",
-        "application": "Breakdowns, builds, blending two tracks, ducking a vocal under a "
-                       "beat.",
+        "sources": "Vocals, and drum-loop or synth samples. It shapes the mic's own sound, not the track on your decks.",
+        "application": "Breakdowns, builds, filtering a loop or vocal in and out under "
+                       "the beat.",
         "limits": "LOWPASS has only cutoff, no resonance control: the EQ peak supplies "
                   "the resonant bump, at a fixed frequency rather than tracking the "
                   "cutoff.",
@@ -133,9 +133,9 @@ PRESETS = [
         "shake_text": "A filtering accent: the high-pass jumps up for a moment, a quick "
                       "'whoosh' of thinness.",
         "lfo_text": "No LFO.",
-        "live": "Push in over the last bars of the outgoing track while the new kick "
-                "comes in on the mixer, then let go.",
-        "sources": "Full mixes, drum loops, vocals, basslines you want out of the way.",
+        "live": "Start a loop on grey and push in over the last bars of the outgoing "
+                "track while the new kick comes in on the mixer, then let go.",
+        "sources": "Vocals, and drum-loop or bass samples you want out of the way.",
         "application": "Bass swaps, intros, making space, tension before a drop.",
         "limits": "A gentle slope, not a steep DJ-mixer isolator: the lows fade rather "
                   "than vanish completely.",
@@ -254,7 +254,7 @@ PRESETS = [
                     "the echoes breathe darker and brighter.",
         "live": "Fire the vocal sample or a short phrase and slowly push in; the echo "
                 "turns from a tail into a rhythm of its own.",
-        "sources": "Vocals, spoken word, percussion, short synth phrases.",
+        "sources": "Vocals, spoken word, percussion near the mic, short synth-phrase samples.",
         "application": "Atmospheric bridges, dark transitions, filling space between "
                        "tracks.",
         "limits": "The EP-2350 output is mono-summed on many setups, so the cross-feed "
@@ -331,7 +331,7 @@ PRESETS = [
         "lfo_text": "No LFO.",
         "live": "Rest lightly on it for MC lines; push for a shouted hook, shake on the "
                 "accent.",
-        "sources": "MC vocals, drums, the industrial hit, basslines.",
+        "sources": "MC vocals, the industrial hit, and drum or bass samples.",
         "application": "Hype moments, aggressive drops, industrial and techno sets.",
         "limits": "No limiter on the output. Set the volume under the lid with the "
                   "handle fully pushed. No BUS routing is used, so the clean part comes "
@@ -368,7 +368,7 @@ PRESETS = [
         "lfo_text": "No LFO.",
         "live": "Push in on the last hit of a track, switch to clean on the next "
                 "downbeat and let the tail finish. Shake to 'kick the tank'.",
-        "sources": "Snares, the spring hit, vocals, stabs, full mixes.",
+        "sources": "Vocals, the spring hit, and snare or stab samples.",
         "application": "Track exits, dub endings, transitions into silence.",
         "limits": "Uses the chain's one REVERB. Long tails: leave space before the "
                   "next track.",
