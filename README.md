@@ -42,15 +42,15 @@ Orange button: **clean → 1 → 2 → 3 → 4**. Clean is the mic's built-in by
 |---|---|---|---|---|
 | 1 | **FILTER DROP** · LOWPASS sweep | Closes the low-pass, 0.95 → 0.15 (push to drop the room) | Resonance-peak accent (EQ gain +0.5) | — |
 | 2 | **HIGH CUT** · HIGHPASS thin-out | Raises the high-pass, 0.0 → 0.70 | Momentary extra high-pass (+0.25) | — |
-| 3 | **ECHO THROW** · dotted-8th DELAY | Throws into the echo: wet 0 → 0.75 | Feedback spike, 0.35 → 0.75 | — |
+| 3 | **ECHO THROW** · dotted-8th DELAY | Throws into the echo: wet 0 → 0.75 | Feedback spike, 0.30 → 0.64 | — |
 | 4 | **BRAKE DOWN** · SAMPLE speed | Slows sample playback, speed 1.0 → 0.15 | Pitch dip, −12 semitones | — |
 
 ### Late Transmission
 
 | # | Effect | Handle | Shake | LFO |
 |---|---|---|---|---|
-| 1 | **CROSSFEED ECHO** · 8th-note DELAY | Cross-feed 0.15 → 0.90: simple repeats → interwoven echoes | Feedback surge, 0.45 → 0.80 | Slow sine on the repeats' low-pass |
-| 2 | **DUB FILTER** · DELAY → LOWPASS | Opens the filter over source and echoes, 0.25 → 0.95 | Feedback throw, 0.55 → 0.80 | Very slow sine, ±0.05 on the filter |
+| 1 | **CROSSFEED ECHO** · 8th-note DELAY | Cross-feed 0.02 → 0.14: simple repeats → interwoven echoes | Feedback surge, 0.36 → 0.64 | Slow sine on the repeats' low-pass |
+| 2 | **DUB FILTER** · DELAY → LOWPASS | Opens the filter over source and echoes, 0.25 → 0.95 | Feedback throw, 0.44 → 0.64 | Very slow sine, ±0.05 on the filter |
 | 3 | **DIRTY CHANNEL** · EQUALISER → DIST | Distortion mix 0.15 → 0.75 (a quarter of the clean signal always kept) | Drive accent, 14 → 30 | — |
 | 4 | **SPRING EXIT** · REVERB spring-mix | Reverb wet 0.20 → 0.85 | Spring "boing", spring-mix 0.5 → 0.95 | — |
 

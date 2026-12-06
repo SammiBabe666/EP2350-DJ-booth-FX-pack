@@ -68,7 +68,7 @@ Practical DJ performance tools for transitions and for shaping incoming audio: a
 
 **Chain:** SAMPLE → HIGHPASS (handling rumble) → DELAY with the wet level on the handle.
 
-**Parameters:** SAMPLE → HIGHPASS (cutoff 0.03) → DELAY (time 0.363, echo 0.35, wet-level 0.0, dry-level 1.0, cross-feed 0.2, lowpass-cutoff 0.6, highpass-cutoff 0.25, balance 0.5)
+**Parameters:** SAMPLE → HIGHPASS (cutoff 0.03) → DELAY (time 0.363, echo 0.30, wet-level 0.0, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.6, highpass-cutoff 0.25, balance 0.5)
 
 **Modulation:** handle `{"row": 2, "param": "wet-level", "depth": 0.75}` · shake `{"row": 2, "param": "echo", "depth": 0.4}` · LFO none · trigger row 0
 
@@ -124,13 +124,13 @@ Darker transitions for underground club sets and atmospheric performance: cross-
 
 **Chain:** SAMPLE → HIGHPASS → DELAY: cross-feed on the handle, feedback on the shake, a slow sine on the repeats' low-pass.
 
-**Parameters:** SAMPLE → HIGHPASS (cutoff 0.05) → DELAY (time 0.242, echo 0.45, wet-level 0.5, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.5, highpass-cutoff 0.2, balance 0.5)
+**Parameters:** SAMPLE → HIGHPASS (cutoff 0.05) → DELAY (time 0.242, echo 0.36, wet-level 0.5, dry-level 1.0, cross-feed 0.02, lowpass-cutoff 0.5, highpass-cutoff 0.2, balance 0.5)
 
 **Modulation:** handle `{"row": 2, "param": "cross-feed", "depth": 0.75}` · shake `{"row": 2, "param": "echo", "depth": 0.35}` · LFO `{"row": 2, "param": "lowpass-cutoff", "depth": 0.12, "shape": "sine", "speed": 0.2, "phase": 0}` · trigger row 0
 
 | Handle | What you hear |
 |---|---|
-| 0% | Cross-feed 0.15: straight 8th-note repeats. |
+| 0% | Cross-feed 0.02: straight 8th-note repeats. |
 | 50% | Cross-feed 0.53: repeats start trading places. |
 | 100% | Cross-feed 0.90: fully interconnected echo web. |
 
@@ -150,7 +150,7 @@ Darker transitions for underground club sets and atmospheric performance: cross-
 
 **Chain:** SAMPLE → dotted-8th DELAY with dark repeats → LOWPASS after the delay, on the handle, so it filters source and echoes together.
 
-**Parameters:** SAMPLE → DELAY (time 0.363, echo 0.55, wet-level 0.55, dry-level 1.0, cross-feed 0.3, lowpass-cutoff 0.35, highpass-cutoff 0.25, balance 0.5) → LOWPASS (cutoff 0.25)
+**Parameters:** SAMPLE → DELAY (time 0.363, echo 0.44, wet-level 0.55, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.35, highpass-cutoff 0.25, balance 0.5) → LOWPASS (cutoff 0.25)
 
 **Modulation:** handle `{"row": 2, "param": "cutoff", "depth": 0.7}` · shake `{"row": 1, "param": "echo", "depth": 0.25}` · LFO `{"row": 2, "param": "cutoff", "depth": 0.05, "shape": "sine", "speed": 0.12, "phase": 0}` · trigger row 0
 
