@@ -68,7 +68,7 @@ Practical DJ performance tools for transitions and for shaping incoming audio: a
 
 **Chain:** SAMPLE → HIGHPASS (handling rumble) → DELAY with the wet level on the handle.
 
-**Parameters:** SAMPLE → HIGHPASS (cutoff 0.03) → DELAY (time 0.363, echo 0.30, wet-level 0.0, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.6, highpass-cutoff 0.25, balance 0.5)
+**Parameters:** SAMPLE → HIGHPASS (cutoff 0.03) → DELAY (time 0.363, echo 0.28, wet-level 0.0, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.6, highpass-cutoff 0.25, balance 0.5)
 
 **Modulation:** handle `{"row": 2, "param": "wet-level", "depth": 0.75}` · shake `{"row": 2, "param": "echo", "depth": 0.4}` · LFO none · trigger row 0
 
@@ -79,7 +79,7 @@ Practical DJ performance tools for transitions and for shaping incoming audio: a
 | 100% | Wet 0.75: big throw, repeats nearly as loud as the source. |
 
 - **Handle:** Throws the sound into the echo: wet level from silent to loud. Linear. Feedback stays at 0.35 unless you shake.
-- **Shake:** An echo accent: feedback jumps to 0.75 so the last word repeats several more times, then fades.
+- **Shake:** An echo accent: feedback jumps to 0.59 so the last word repeats several more times, then fades.
 - **LFO:** No LFO.
 - **Perform:** Push in on the last word or snare of a phrase and release straight away: the echoes carry on over the gap.
 - **Source material:** Vocals, MC lines, snares, stabs, the end of a loop.
@@ -124,7 +124,7 @@ Darker transitions for underground club sets and atmospheric performance: cross-
 
 **Chain:** SAMPLE → HIGHPASS → DELAY: cross-feed on the handle, feedback on the shake, a slow sine on the repeats' low-pass.
 
-**Parameters:** SAMPLE → HIGHPASS (cutoff 0.05) → DELAY (time 0.242, echo 0.36, wet-level 0.5, dry-level 1.0, cross-feed 0.02, lowpass-cutoff 0.5, highpass-cutoff 0.2, balance 0.5)
+**Parameters:** SAMPLE → HIGHPASS (cutoff 0.05) → DELAY (time 0.242, echo 0.33, wet-level 0.5, dry-level 1.0, cross-feed 0.02, lowpass-cutoff 0.5, highpass-cutoff 0.2, balance 0.5)
 
 **Modulation:** handle `{"row": 2, "param": "cross-feed", "depth": 0.75}` · shake `{"row": 2, "param": "echo", "depth": 0.35}` · LFO `{"row": 2, "param": "lowpass-cutoff", "depth": 0.12, "shape": "sine", "speed": 0.2, "phase": 0}` · trigger row 0
 
@@ -135,7 +135,7 @@ Darker transitions for underground club sets and atmospheric performance: cross-
 | 100% | Cross-feed 0.90: fully interconnected echo web. |
 
 - **Handle:** Changes the echo character: from simple repeats to cross-fed, bouncing, interwoven echoes. Linear. Feedback stays at 0.45 so the web keeps decaying.
-- **Shake:** An echo accent: feedback surges to 0.80 for a moment.
+- **Shake:** An echo accent: feedback surges to 0.59 for a moment.
 - **LFO:** Slow sine (one cycle every five seconds) on the repeats' low-pass: the echoes breathe darker and brighter.
 - **Perform:** Fire the vocal sample or a short phrase and slowly push in; the echo turns from a tail into a rhythm of its own.
 - **Source material:** Vocals, spoken word, percussion near the mic, short synth-phrase samples.
@@ -150,7 +150,7 @@ Darker transitions for underground club sets and atmospheric performance: cross-
 
 **Chain:** SAMPLE → dotted-8th DELAY with dark repeats → LOWPASS after the delay, on the handle, so it filters source and echoes together.
 
-**Parameters:** SAMPLE → DELAY (time 0.363, echo 0.44, wet-level 0.55, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.35, highpass-cutoff 0.25, balance 0.5) → LOWPASS (cutoff 0.25)
+**Parameters:** SAMPLE → DELAY (time 0.363, echo 0.41, wet-level 0.55, dry-level 1.0, cross-feed 0.15, lowpass-cutoff 0.35, highpass-cutoff 0.25, balance 0.5) → LOWPASS (cutoff 0.25)
 
 **Modulation:** handle `{"row": 2, "param": "cutoff", "depth": 0.7}` · shake `{"row": 1, "param": "echo", "depth": 0.25}` · LFO `{"row": 2, "param": "cutoff", "depth": 0.05, "shape": "sine", "speed": 0.12, "phase": 0}` · trigger row 0
 
@@ -161,12 +161,12 @@ Darker transitions for underground club sets and atmospheric performance: cross-
 | 100% | Cutoff 0.95: open and bright. |
 
 - **Handle:** Opens the low-pass over the source and its dub echoes. Linear. A tiny, slow LFO keeps the filter alive when the handle is still.
-- **Shake:** Throws more feedback: echo jumps to 0.80 and the repeats build before they fade.
+- **Shake:** Throws more feedback: echo jumps to 0.59 and the repeats build before they fade.
 - **LFO:** Very slow sine (one cycle every eight seconds), ±0.05 on the filter.
 - **Perform:** Start the dub loop, ride the handle up and down like a mixer EQ, shake on the off-beat chord.
 - **Source material:** The dub loop, chords, skanks, vocals, percussion.
 - **Use for:** Dub breakdowns, long blends, late-night transitions.
-- **Limitations:** Delay feedback rests at 0.55 and peaks at 0.80, so it never self-oscillates. Not tempo-synced (124 BPM dotted 8th).
+- **Limitations:** Delay feedback rests at 0.41 and peaks at 0.59, so it never self-oscillates. Not tempo-synced (124 BPM dotted 8th).
 
 ### 3. DIRTY CHANNEL
 
@@ -202,7 +202,7 @@ Darker transitions for underground club sets and atmospheric performance: cross-
 
 **Chain:** SAMPLE → HIGHPASS → REVERB with spring-mix: wet level on the handle, spring-mix on the shake.
 
-**Parameters:** SAMPLE → HIGHPASS (cutoff 0.06) → REVERB (time 0.55, wet-level 0.2, dry-level 1.0, spring-mix 0.5, highpass-cutoff 0.2)
+**Parameters:** SAMPLE → HIGHPASS (cutoff 0.06) → REVERB (time 0.55, wet-level 0.14, dry-level 1.0, spring-mix 0.5, highpass-cutoff 0.2)
 
 **Modulation:** handle `{"row": 2, "param": "wet-level", "depth": 0.65}` · shake `{"row": 2, "param": "spring-mix", "depth": 0.45}` · LFO none · trigger row 0
 
