@@ -120,3 +120,7 @@ python3 tools/generate_samples.py && python3 tools/build.py && python3 tools/ren
 Samples, presets, previews and documentation: **CC BY 4.0**. Use them in any music, including commercial releases, sets and streams; credit "Nola Drift" where credits are listed. Scripts in `tools/`: MIT. See [LICENSE](LICENSE). No teenage engineering factory samples, proprietary assets or commercial music are included.
 
 Part of the [Unofficial TE FX-MIC Hub](https://sammibabe666.github.io/unofficial-TE-FX-mic-hub/) · [buy me a coffee](https://buymeacoffee.com/sammibabe666)
+
+## Compliance
+
+Self-audited for intellectual property, licensing and trademark issues on 14 December 2026: see [COMPLIANCE_AUDIT.md](COMPLIANCE_AUDIT.md).
